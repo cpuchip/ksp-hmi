@@ -41,7 +41,7 @@ wide-open lane that lands exactly on top of assets we already own.
 ```
 
 Voice in, telemetry-aware plan, **confirm gate**, autopilot executes, CAPCOM reads it back. A local
-copilot that flies with a nine-year-old — not a cloud API that flies *for* him.
+copilot that flies with a kid — not a cloud API that flies *for* him.
 
 ## Why this is ours to build
 
@@ -63,8 +63,8 @@ confirm-gated, voice-first copilot with a real physical panel — and a kid in t
 ## The father-son angle
 
 This is the point, not a footnote. First Orbit, Kernel Panic, Little Farm Game — the pattern is games
-built *with* his kids, where the kid's hand is on the design. KSP is the real-physics version: a nine-
-year-old learns orbits by *doing* them, with a patient copilot that explains the burn, waits for his
+built *with* his kids, where the kid's hand is on the design. KSP is the real-physics version: a
+kid learns orbits by *doing* them, with a patient copilot that explains the burn, waits for his
 "go," and never takes the stick without permission. The confirm gate isn't just safety engineering —
 it's the whole pedagogy. The AI is the co-pilot; the kid is the commander.
 

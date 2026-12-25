@@ -107,7 +107,7 @@ CAPCOM experience, but on our local stack, and eventually with real hardware.
 - **ESP32 physical panel (the differentiator):** drive the **space-center ESP32-P4** hardware from
   live telemetry — real burn light, staging LEDs, gauges — and feed physical switches back as
   commands. kRPC speaks **serialio (Arduino)** natively; Kerlexa (2019) proved the concept. This is
-  the lane nobody else is doing well, and it's the most fun for a nine-year-old commander.
+  the lane nobody else is doing well, and it's the most fun for a kid commander.
 - **(Optional) KSPDG eval harness:** adopt MIT-LL's **spacegym-kspdg** Gym environments to rigorously
   benchmark the copilot's maneuvering (pursuit-evasion, etc.). Requires the **Making History** DLC +
   PhysicsRangeExtender — heavier setup, so this is opt-in, not on the critical path.
